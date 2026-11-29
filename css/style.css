@@ -81,6 +81,37 @@ main {
     padding: 30px;
 }
 
+#advert_big {
+    background: white;
+    width: 600px;
+    height: 200px;
+    margin: 10px;
+    transition: all 1s ease;
+
+}
+
+#advert_big p {
+    padding: 30px;
+}
+
+#advert_big a {
+    background-color: black;
+    column-rule-color: white;
+    padding: 15px 20px;
+    text-align: center;
+    display: block;
+    margin: 20px, 50px;
+
+}
+
+#advert_big:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+
 #advert a {
     background-color: black;
     column-rule-color: white;
@@ -95,7 +126,7 @@ main {
     background-color: black;
     color: white;
     cursor: pointer;
-    transform: scale(1.2);
+    transform: scale(1.05);
 }
 
 
