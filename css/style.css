@@ -22,7 +22,7 @@ body {
     margin: auto;
     
     background-color: var(--prim-blue);
-    grid-template-rows: 10% 5% 47.5% 30% 8.5%;
+    grid-template-rows: 7.5% 5% 13.6% auto 11%;
     grid-template-columns: 15vw 85vw;
     grid-template-areas: 
     'hd hd' /*fix*/
@@ -57,8 +57,7 @@ nav {
 nav a   {
     background-color: var(--white1);
     padding: 12px;
-    
-
+    margin: 10px;
 }
 
 main {
@@ -66,12 +65,40 @@ main {
     background-color: var(--sec-blue);
 
     display: flex;
-    justify-content: left;
+    align-content: flex-start;
     
     flex-wrap: wrap;
     overflow: hidden;
 
 }
+
+.big_text {
+    background: white;
+    width: 600px;
+    height: 600px;
+    margin: 10px;
+    transition: all 1s ease;
+}
+
+.big_text p {
+    padding: 30px;
+}
+.big_text h2 {
+    padding: 30px;
+}
+
+.big_text a {
+    padding: 30px;
+
+}
+
+.image_big {
+    background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
+    height: 312px;
+    margin-bottom: 3px;
+    background-size: cover;
+}
+
 
 .advert {
     background: white;
@@ -86,16 +113,67 @@ main {
     padding: 30px;
 }
 
+.advert a {
+    background-color: black;
+    column-rule-color: white;
+    padding: 15px 20px;
+    text-align: center;
+    display: block;
+    margin: 20px, 50px;
+
+}
+
+.advert:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
 .advert_big {
     background: white;
     width: 600px;
     height: 200px;
     margin: 10px;
     transition: all 1s ease;
+}
+
+.product {
+    background: white;
+    width: 300px;
+    height: 300px;
+    margin: 30px;
+    transition: all 1s ease;
 
 }
 
-.advert_big p {
+.product p {
+    padding: 30px;
+}
+
+.product a {
+    background-color: black;
+    column-rule-color: white;
+    padding: 15px 20px;
+    text-align: center;
+    display: block;
+    margin: 20px, 50px;
+
+}
+
+.product:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+
+
+
+
+
+.advert_big h3 {
     padding: 30px;
 }
 
@@ -117,23 +195,6 @@ main {
 }
 
 
-.advert a {
-    background-color: black;
-    column-rule-color: white;
-    padding: 15px 20px;
-    text-align: center;
-    display: block;
-    margin: 20px, 50px;
-
-}
-
-.advert:hover{
-    background-color: black;
-    color: white;
-    cursor: pointer;
-    transform: scale(1.05);
-}
-
 
 aside {
     grid-area: as;
@@ -150,14 +211,14 @@ aside {
 
 }
 
-.aside_vert p {
+.aside_vert a {
     padding: 3px;
     align-self: center;
 }
 
 .aside_vert a {
-    background-color: black;
-    column-rule-color: white;
+    background-color: white;
+    column-rule-color: black;
     padding: 15px 20px;
     text-align: center;
     display: block;
@@ -166,8 +227,8 @@ aside {
 }
 
 .aside_vert:hover{
-    background-color: black;
-    color: white;
+    background-color: white;
+    color: black;
     cursor: pointer;
     transform: scale(1.05);
 }
