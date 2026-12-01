@@ -13,7 +13,7 @@ body {
     padding-bottom: 1.5%;
 }
 
-#wrapper {
+.wrapper {
     display: grid;
     overflow: hidden;
     grid-gap: 10px;
@@ -22,12 +22,13 @@ body {
     margin: auto;
     
     background-color: var(--prim-blue);
-    grid-template-rows: 10% 5% 77.5% 8.5%;
+    grid-template-rows: 10% 5% 47.5% 30% 8.5%;
     grid-template-columns: 15vw 85vw;
     grid-template-areas: 
     'hd hd' /*fix*/
     'nv nv'
     'as mn'
+    '.. mn'
     'ft ft'
     ;
 }
@@ -41,6 +42,7 @@ header{
     padding: 25px;
     display: flex;
     align-items: center;
+    justify-content: left;
 }
 
 nav {
@@ -54,6 +56,8 @@ nav {
 
 nav a   {
     background-color: var(--white1);
+    padding: 12px;
+    
 
 }
 
@@ -62,13 +66,14 @@ main {
     background-color: var(--sec-blue);
 
     display: flex;
-    justify-content: center;
+    justify-content: left;
     
     flex-wrap: wrap;
+    overflow: hidden;
 
 }
 
-#advert {
+.advert {
     background: white;
     width: 200px;
     height: 200px;
@@ -77,11 +82,11 @@ main {
 
 }
 
-#advert p {
+.advert p {
     padding: 30px;
 }
 
-#advert_big {
+.advert_big {
     background: white;
     width: 600px;
     height: 200px;
@@ -90,11 +95,11 @@ main {
 
 }
 
-#advert_big p {
+.advert_big p {
     padding: 30px;
 }
 
-#advert_big a {
+.advert_big a {
     background-color: black;
     column-rule-color: white;
     padding: 15px 20px;
@@ -104,7 +109,7 @@ main {
 
 }
 
-#advert_big:hover{
+.advert_big:hover{
     background-color: black;
     color: white;
     cursor: pointer;
@@ -112,7 +117,7 @@ main {
 }
 
 
-#advert a {
+.advert a {
     background-color: black;
     column-rule-color: white;
     padding: 15px 20px;
@@ -122,7 +127,7 @@ main {
 
 }
 
-#advert:hover{
+.advert:hover{
     background-color: black;
     color: white;
     cursor: pointer;
@@ -134,6 +139,37 @@ aside {
     grid-area: as;
     background-color: var(--sec-blue);
 
+}
+
+.aside_vert {
+    background: white;
+    width: auto;
+    height: 50px;
+    margin: 10px;
+    transition: all 1s ease;
+
+}
+
+.aside_vert p {
+    padding: 3px;
+    align-self: center;
+}
+
+.aside_vert a {
+    background-color: black;
+    column-rule-color: white;
+    padding: 15px 20px;
+    text-align: center;
+    display: block;
+    margin: 20px, 50px;
+
+}
+
+.aside_vert:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    transform: scale(1.05);
 }
 
 footer {
