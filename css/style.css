@@ -114,6 +114,10 @@ body {
     ;
 }
 
+h2 {
+    font-family: "Zen Dots";
+}
+
 header{
     grid-area: hd;
     background-color: var(--sec-blue);
