@@ -1,8 +1,71 @@
+@import url(https://googleapis.com);
+
 :root {
   --prim-blue: #286EAA; 
   --sec-blue: #173D5E;
   --white1: #FFFFFF;
 }
+
+.zen-dots-regular {
+  font-family: "Zen Dots", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.blinker-thin {
+  font-family: "Blinker", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.blinker-extralight {
+  font-family: "Blinker", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.blinker-light {
+  font-family: "Blinker", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.blinker-regular {
+  font-family: "Blinker", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.blinker-semibold {
+  font-family: "Blinker", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.blinker-bold {
+  font-family: "Blinker", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.blinker-extrabold {
+  font-family: "Blinker", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.blinker-black {
+  font-family: "Blinker", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.electrolize-regular {
+  font-family: "Electrolize", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
 
 body {
     width: 100vw;
@@ -23,11 +86,10 @@ body {
     
     background-color: var(--prim-blue);
     grid-template-rows: 7.5% 5% 76.5% 11%;
-    grid-template-columns: 80% 20%;
+    grid-template-columns: 60% 40%;
     grid-template-areas: 
     'hd hd' /*fix*/
     'nv nv'
-    'mn as'
     'mn as'
     'ft ft'
     ;
@@ -57,7 +119,7 @@ header{
     background-color: var(--sec-blue);
     color: var(--white1);
     font-size: 50px;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Zen Dots";
     padding: 25px;
     display: flex;
     align-items: center;
@@ -75,6 +137,7 @@ nav {
 
 nav a   {
     background-color: var(--white1);
+    font-family: "electrolize";
     padding: 12px;
     margin: 10px;
 }
@@ -114,6 +177,35 @@ main {
 .image_big {
     background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
     height: 312px;
+    margin-bottom: 3px;
+    background-size: cover;
+}
+
+
+.prod_page_item {
+    background: white;
+    width: 900px;
+    height: 900px;
+    margin: 10px;
+    transition: all 1s ease;
+}
+
+.prod_page_item p {
+    padding: 30px;
+}
+.prod_page_item h2 {
+    padding: 30px;
+}
+
+.prod_page_item a {
+    padding: 30px;
+
+}
+
+.prod_page_item_img {
+    background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
+    height: 512px;
+    width: auto;
     margin-bottom: 3px;
     background-size: cover;
 }
@@ -221,35 +313,36 @@ aside {
 
 }
 
-.aside_vert {
+.cat_desc {
     background: white;
     width: auto;
-    height: 50px;
+    height: 300px;
     margin: 10px;
     transition: all 1s ease;
 
 }
 
-.aside_vert a {
+.cat_desc h2 {
+    padding: 10px;
+}
+
+.cat_desc a {
     padding: 3px;
     align-self: center;
 }
 
-.aside_vert a {
-    background-color: white;
-    column-rule-color: black;
-    padding: 15px 20px;
-    text-align: center;
-    display: block;
-    margin: 20px, 50px;
+.title_aside_prod {
+    background-color: #FFFFFF;
+    padding: 50px;
+    margin: 10px;
 
 }
 
-.aside_vert:hover{
-    background-color: white;
-    color: black;
-    cursor: pointer;
-    transform: scale(1.05);
+.per_edition {
+    background-color: #286EAA;
+    padding: 5px;
+    margin: 10px;
+
 }
 
 footer {
