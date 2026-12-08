@@ -99,7 +99,7 @@ body {
     display: grid;
     overflow: hidden;
     grid-gap: 10px;
-    height: 200vw; /*plz change*/
+    height: 100vw; /*plz change*/
     width: 95vw;
     margin: auto;
     
@@ -320,9 +320,8 @@ aside {
 .cat_desc {
     background: white;
     width: auto;
-    height: 300px;
+    height: 500px;
     margin: 10px;
-    transition: all 1s ease;
 
 }
 
@@ -331,6 +330,28 @@ aside {
 }
 
 .cat_desc a {
+    padding: 3px;
+    align-self: center;
+}
+
+
+
+
+
+.cat_price {
+    background: white;
+    width: auto;
+    height: 500px;
+    margin: 10px;
+    transition: all 1s ease;
+
+}
+
+.cat_price h2 {
+    padding: 10px;
+}
+
+.cat_price a {
     padding: 3px;
     align-self: center;
 }
