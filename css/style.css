@@ -80,12 +80,12 @@ body {
     display: grid;
     overflow: hidden;
     grid-gap: 10px;
-    height: 200vw; /*plz change*/
+    height: 290vh; /*plz change*/
     width: 95vw;
     margin: auto;
     
     background-color: var(--prim-blue);
-    grid-template-rows: 7.5% 5% 76.5% 11%;
+    grid-template-rows: 15vh 10vh auto 22vh;
     grid-template-columns: 60% 40%;
     grid-template-areas: 
     'hd hd' /*fix*/
@@ -99,12 +99,12 @@ body {
     display: grid;
     overflow: hidden;
     grid-gap: 10px;
-    height: 100vw; /*plz change*/
+    height: 130vh; /*plz change*/
     width: 95vw;
     margin: auto;
     
     background-color: var(--prim-blue);
-    grid-template-rows: 7.5% 5% 76.5% 11%;
+    grid-template-rows: 15vh 10vh auto 22vh;
     grid-template-columns: 15vw 85vw;
     grid-template-areas: 
     'hd hd' /*fix*/
@@ -188,8 +188,8 @@ main {
 
 .prod_page_item {
     background: white;
-    width: 900px;
-    height: 900px;
+    width: 100%;
+    height: auto;
     margin: 10px;
     transition: all 1s ease;
 }
@@ -276,7 +276,7 @@ main {
 
 }
 
-.product:hover{
+.product:hover {
     background-color: black;
     color: white;
     cursor: pointer;
@@ -314,14 +314,16 @@ main {
 aside {
     grid-area: as;
     background-color: var(--sec-blue);
+    padding-right: 10px;
 
 }
 
 .cat_desc {
     background: white;
     width: auto;
-    height: 500px;
+    height: auto;
     margin: 10px;
+    padding: 10px;
 
 }
 
@@ -341,7 +343,7 @@ aside {
 .cat_price {
     background: white;
     width: auto;
-    height: 500px;
+    height: auto;
     margin: 10px;
     transition: all 1s ease;
 
@@ -351,8 +353,10 @@ aside {
     padding: 10px;
 }
 
-.cat_price a {
-    padding: 3px;
+.cat_price p {
+    padding: 10vh;
+    overflow: hidden;
+    justify-self: center;
     align-self: center;
 }
 
