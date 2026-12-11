@@ -85,7 +85,7 @@ body {
     margin: auto;
     
     background-color: var(--prim-blue);
-    grid-template-rows: 7.5% 5% 76.5% 11%;
+    grid-template-rows: 3.75% 2.5% auto 5.5%;
     grid-template-columns: 60% 40%;
     grid-template-areas: 
     'hd hd' /*fix*/
@@ -162,20 +162,21 @@ main {
     background: white;
     width: 400px;
     height: 600px;
-    margin: 10px;
+    margin: 15px;
     transition: all 1s ease;
 }
 
 .big_text p {
-    padding: 30px;
+    padding: 10px;
 }
 .big_text h2 {
-    padding: 30px;
+    margin-left: 20px;
+    margin-top: 30px;
+    
 }
 
 .big_text a {
-    padding: 30px;
-
+    margin-left: 12px;
 }
 
 .image_big {
@@ -282,10 +283,6 @@ main {
     cursor: pointer;
     transform: scale(1.05);
 }
-
-
-
-
 
 
 .advert_big h3 {
