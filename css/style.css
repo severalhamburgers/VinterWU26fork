@@ -76,6 +76,25 @@ body {
     padding-bottom: 1.5%;
 }
 
+.wrapper_index {
+    display: grid;
+    overflow: hidden;
+    grid-gap: 10px;
+    height: 130vh; /*plz change*/
+    width: 95vw;
+    margin: auto;
+    
+    background-color: var(--prim-blue);
+    grid-template-rows: 15vh 10vh auto 22vh;
+    grid-template-columns: 15vw 85vw;
+    grid-template-areas: 
+    'hd hd' /*fix*/
+    'nv nv'
+    'mn mn'
+    'ft ft'
+    ;
+}
+
 .wrapper_prod {
     display: grid;
     overflow: hidden;
@@ -95,7 +114,7 @@ body {
     ;
 }
 
-.wrapper_index {
+.wrapper_our_prods {
     display: grid;
     overflow: hidden;
     grid-gap: 10px;
@@ -158,11 +177,27 @@ main {
 
 }
 
+.to_prods a {
+    background-color: var(--prim-blue);
+    font-family: "electrolize";
+    padding: 12px;
+    margin: 10px;
+
+}
+
+.to_prods p {
+    background-color: var(--white1);
+    font-family: "electrolize";
+    padding: 12px;
+    margin: 10px;
+
+}
+
 .big_text {
     background: white;
-    width: 400px;
+    width: 30vw;
     height: 600px;
-    margin: 15px;
+    margin: 0.85vw;
     transition: all 1s ease;
 }
 
