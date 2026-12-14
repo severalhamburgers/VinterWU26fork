@@ -5,79 +5,17 @@
   --sec-blue: #173D5E;
   --thi-blue: #399aee;
   --hov-blue: #abc9e2;
-  --alt-purp:#AB0692;   /*square men lite moddat*/
+  --alt-purp:#751767;   /*square men lite moddat för accsess*/
   --hov-purp:#ff58e6;
   --white1: #FFFFFF;
 }
-
-.zen-dots-regular {
-  font-family: "Zen Dots", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.blinker-thin {
-  font-family: "Blinker", sans-serif;
-  font-weight: 100;
-  font-style: normal;
-}
-
-.blinker-extralight {
-  font-family: "Blinker", sans-serif;
-  font-weight: 200;
-  font-style: normal;
-}
-
-.blinker-light {
-  font-family: "Blinker", sans-serif;
-  font-weight: 300;
-  font-style: normal;
-}
-
-.blinker-regular {
-  font-family: "Blinker", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
-.blinker-semibold {
-  font-family: "Blinker", sans-serif;
-  font-weight: 600;
-  font-style: normal;
-}
-
-.blinker-bold {
-  font-family: "Blinker", sans-serif;
-  font-weight: 700;
-  font-style: normal;
-}
-
-.blinker-extrabold {
-  font-family: "Blinker", sans-serif;
-  font-weight: 800;
-  font-style: normal;
-}
-
-.blinker-black {
-  font-family: "Blinker", sans-serif;
-  font-weight: 900;
-  font-style: normal;
-}
-
-.electrolize-regular {
-  font-family: "Electrolize", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-}
-
 
 body {
     width: 100vw;
     height: 100vh;
     background-color: var(--prim-blue);
     overflow-x: hidden;
-    padding-top: 1.5%;
-    padding-bottom: 1.5%;
+    
 }
 
 .wrapper_index {
@@ -85,12 +23,12 @@ body {
     overflow: hidden;
     grid-gap: 10px;
     height: auto; /*plz change*/
-    width: 95vw;
-    margin: auto;
+    width: 100%;  
+    margin: auto;  
     
     background-color: var(--prim-blue);
     grid-template-rows: 15vh 10vh auto 22vh;
-    grid-template-columns: 15vw 85vw;
+    grid-template-columns: 15% 85%;
     grid-template-areas: 
     'hd hd' /*fix*/
     'nv nv'
@@ -106,7 +44,7 @@ body {
     height: auto; /*plz change*/
     width: 95vw;
     margin: auto;
-    
+
     background-color: var(--prim-blue);
     grid-template-rows: 15vh 10vh auto 22vh;
     grid-template-columns: 60% 40%;
@@ -170,6 +108,7 @@ nav a   {
     border-radius: 20px;
     text-decoration: none;
     color: black;
+    border: solid 5px;
 }
 
 nav a:hover{
@@ -238,13 +177,15 @@ main {
     font-family: "Zen Dots";
     font-size: 1.5rem;
     position: absolute;
-    top: 58%;
+    top: 58.5%;
     left: 49.5%;
     transform: translate(-50%, -50%);
     padding: 15px;
     margin: 10px;
     color: white;
     text-decoration: none;
+    border: solid 7px;
+    border-color: #000000;
 }
 
 .hero_button:hover {
@@ -351,11 +292,11 @@ main {
 .big_text {
     border: black;
     border-radius: 10px;
-    
+    border: solid 7px;
 
     overflow: hidden;
     background: var(--alt-purp);
-    width: 30vw;
+    width: 29%;
     height: 600px;
     margin-left: 10px;
     margin-right: 10px;
@@ -369,18 +310,24 @@ main {
     border-radius: 10px;
     background-color: var(--white1);
     color: black;
+    border: solid 5px;
     font-family: "Electrolize";
+    font-weight: 400;
     margin: 20px;
     padding: 10px;
 }
 .big_text h2 {
     color: #FFFFFF;
+    text-shadow: 0px 3px 5px #000000;   
     margin-left: 20px;
     margin-top: 20px;
 }
 
 .big_text a {
     background-color: var(--thi-blue);
+    font-family: "Electrolize";
+    font-weight: 600;
+    border: solid 4.5px;
     color: black;
     padding: 10px; 
     border-radius: 5px;
@@ -412,18 +359,32 @@ main {
 
 
 .prod_page_item {
-    background: white;
+    background: var(--alt-purp);
     width: 100%;
     height: auto;
     margin: 10px;
     transition: all 1s ease;
+    border-radius: 15px;
+    border: solid 7px;
 }
 
 .prod_page_item p {
     padding: 30px;
+    color: #FFFFFF;
+    font-family: "Electrolize";
 }
+
 .prod_page_item h2 {
-    padding: 30px;
+    padding: 15px;
+    color:#FFFFFF;
+    text-shadow: 0px 3px 5px #000000;   
+}
+
+.prod_page_item h3 {
+    padding: 15px;
+    color:#FFFFFF;
+    font-family: "Zen Dots";
+    text-shadow: 0px 3px 10px #000000;   
 }
 
 .prod_page_item a {
@@ -437,6 +398,8 @@ main {
     width: auto;
     margin-bottom: 3px;
     background-size: cover;
+    border-top-left-radius: 7px;
+    border-top-right-radius: 7px;
 }
 
 
@@ -540,15 +503,20 @@ aside {
 }
 
 .cat_desc {
-    background: white;
+    background: var(--prim-blue);
+    
     width: auto;
     height: auto;
+    border-radius: 15px;
+    border: solid 7px;
     margin: 10px;
     padding: 10px;
 
 }
 
 .cat_desc h2 {
+    color: var(--white1);
+    text-shadow: 0px 3px 5px #000000;   
     padding: 10px;
 }
 
@@ -562,38 +530,73 @@ aside {
 
 
 .cat_price {
-    background: white;
+    background: var(--alt-purp);
     width: auto;
-    height: auto;
+    height: 20vh;
     margin: 10px;
     transition: all 1s ease;
+    border-radius: 15px;
+    border: solid 7px;
 
 }
 
 .cat_price h2 {
+    color: var(--white1);
+    text-shadow: 0px 3px 5px #000000;   
     padding: 10px;
+
 }
 
 .cat_price p {
-    padding: 10vh;
+    font-family: "Electrolize";
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-left: 25px;
     overflow: hidden;
     justify-self: center;
     align-self: center;
+    color: var(--white1);
+    text-shadow: 0px 3px 5px #000000; 
 }
 
 .title_aside_prod {
-    background-color: #FFFFFF;
-    padding: 50px;
+    background-color: var(--prim-blue);
+    
+    border-radius: 15px;
+    border: solid 7px;
+    padding: 30px;
     margin: 10px;
+}
+
+.title_aside_prod h2{
+    color: var(--white1);
+    text-shadow: 0px 3px 5px #000000;   
 
 }
 
 .per_edition {
-    background-color: #286EAA;
+    background-color: var(--alt-purp);
     padding: 5px;
     margin: 10px;
-
+    border-radius: 15px;
+    border: solid 7px;
 }
+
+.per_edition h4 {
+    color: var(--white1);
+    font-family: "Electrolize";
+    text-shadow: 0px 3px 5px #000000;   
+    font-weight: 900;
+}
+
+.per_edition ul {
+    color: var(--white1);
+    font-family: "Electrolize";
+    font-weight: 600;
+    text-shadow: 0px 3px 8px #000000;   
+}
+
+
 
 footer {
     grid-area: ft;
