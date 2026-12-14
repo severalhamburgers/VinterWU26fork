@@ -3,6 +3,10 @@
 :root {
   --prim-blue: #286EAA; 
   --sec-blue: #173D5E;
+  --thi-blue: #399aee;
+  --hov-blue: #abc9e2;
+  --alt-purp:#AB0692;   /*square men lite moddat*/
+  --hov-purp:#ff58e6;
   --white1: #FFFFFF;
 }
 
@@ -163,6 +167,14 @@ nav a   {
     font-family: "electrolize";
     padding: 12px;
     margin: 10px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover{
+    background-color: var(--hov-blue);
+
 }
 
 main {
@@ -181,7 +193,6 @@ main {
     background: white;
     width: 100vw;
     height: auto;
-    margin: 10px;
     transition: all 1s ease;
 
     position: relative;
@@ -209,6 +220,37 @@ main {
     transform: translate(-50%, -50%);
 }
 
+.hero_txt_under2 {
+    background-color: #AB0692;
+    color: white;
+    position: absolute;
+    font-family: "Blinker";
+    font-weight: 600;
+    font-size: 1.5rem;
+    top: 52.7%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.hero_button {
+    background-color: #AB0692;
+    border-radius: 20px;
+    font-family: "Zen Dots";
+    font-size: 1.5rem;
+    position: absolute;
+    top: 58%;
+    left: 49.5%;
+    transform: translate(-50%, -50%);
+    padding: 15px;
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.hero_button:hover {
+    background-color: var(--hov-purp);
+}
+
 .hero p {
     padding: 30px;
 }
@@ -216,18 +258,6 @@ main {
     padding: 30px;
 }
 
-.hero a {
-    color: rgb(255, 0, 0);
-    background-color: #FFFFFF;
-    font-family: "Zen Dots";
-    font-size: 1.5rem;
-    position: absolute;
-    top: 58%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    padding: 15px;
-    margin: 10px;
-}
 
 .hero_img {
     background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
@@ -237,16 +267,16 @@ main {
     background-size: cover;
 }
 
-.desc_index {
+.desc_index_left {
     background: white;
-    width: 25vw;
+    width: 47.5vw;
     height: 25vh;
     margin: 10px;
     transition: all 1s ease;
 
 }
 
-.desc_index_img {
+.desc_index_left_img {
     background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
     height: 100%;
     width: 50%;
@@ -255,7 +285,30 @@ main {
     background-size: cover;
 }
 
-.desc_index p {
+.desc_index_left p {
+    font-family: "Blinker";
+
+}
+
+.desc_index_right {
+    background: white;
+    width: 47.5vw;
+    height: 25vh;
+    margin: 10px;
+    transition: all 1s ease;
+
+}
+
+.desc_index_right_img {
+    background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
+    height: 100%;
+    width: 50%;
+    overflow: hidden;
+    margin-bottom: 3px;
+    background-size: cover;
+}
+
+.desc_index_right p {
     font-family: "Blinker";
 
 }
@@ -281,7 +334,7 @@ main {
 
 .to_prods a {
     background-color: var(--prim-blue);
-    font-family: "electrolize";
+    font-family: "Electrolize";
     padding: 12px;
     margin: 10px;
 
@@ -289,34 +342,68 @@ main {
 
 .to_prods p {
     background-color: var(--white1);
-    font-family: "electrolize";
+    font-family: "Electrolize";
     padding: 12px;
     margin: 10px;
 
 }
 
 .big_text {
-    background: white;
+    border: black;
+    border-radius: 10px;
+    
+
+    overflow: hidden;
+    background: var(--alt-purp);
     width: 30vw;
     height: 600px;
-    margin: 0.85vw;
+    margin-left: 10px;
+    margin-right: 10px;
+    
+    margin-top: 10px;
+    margin-bottom: 10px;       
     transition: all 1s ease;
 }
 
 .big_text p {
+    border-radius: 10px;
+    background-color: var(--white1);
+    color: black;
+    font-family: "Electrolize";
+    margin: 20px;
     padding: 10px;
 }
 .big_text h2 {
+    color: #FFFFFF;
     margin-left: 20px;
-    margin-top: 30px;
-    
+    margin-top: 20px;
 }
 
 .big_text a {
+    background-color: var(--thi-blue);
+    color: black;
+    padding: 10px; 
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 50px;
+    margin-left: 12px;
+}
+
+.big_text a:hover {
+    background-color: var(--hov-blue);
+    color: black;
+    padding: 10px; 
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 50px;
     margin-left: 12px;
 }
 
 .image_big {
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 10px;
     background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
     height: 312px;
     margin-bottom: 3px;
