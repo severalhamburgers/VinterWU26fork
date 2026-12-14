@@ -80,7 +80,7 @@ body {
     display: grid;
     overflow: hidden;
     grid-gap: 10px;
-    height: 130vh; /*plz change*/
+    height: auto; /*plz change*/
     width: 95vw;
     margin: auto;
     
@@ -99,7 +99,7 @@ body {
     display: grid;
     overflow: hidden;
     grid-gap: 10px;
-    height: 290vh; /*plz change*/
+    height: auto; /*plz change*/
     width: 95vw;
     margin: auto;
     
@@ -118,7 +118,7 @@ body {
     display: grid;
     overflow: hidden;
     grid-gap: 10px;
-    height: 130vh; /*plz change*/
+    height: auto; /*plz change*/
     width: 95vw;
     margin: auto;
     
@@ -176,6 +176,108 @@ main {
     overflow: hidden;
 
 }
+
+.hero {
+    background: white;
+    width: 100vw;
+    height: auto;
+    margin: 10px;
+    transition: all 1s ease;
+
+    position: relative;
+    text-align: center;
+}
+
+.hero_txt {
+    color: white;
+    font-family: "Zen Dots";
+    font-size: 2.5rem;
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.hero_txt_under {
+    color: white;
+    position: absolute;
+    font-family: "Blinker";
+    font-weight: 600;
+    font-size: 1.5rem;
+    top: 52.7%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.hero p {
+    padding: 30px;
+}
+.hero h2 {
+    padding: 30px;
+}
+
+.hero a {
+    color: rgb(255, 0, 0);
+    background-color: #FFFFFF;
+    font-family: "Zen Dots";
+    font-size: 1.5rem;
+    position: absolute;
+    top: 58%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 15px;
+    margin: 10px;
+}
+
+.hero_img {
+    background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
+    height: 100vh;
+    width: auto;
+    margin-bottom: 3px;
+    background-size: cover;
+}
+
+.desc_index {
+    background: white;
+    width: 25vw;
+    height: 25vh;
+    margin: 10px;
+    transition: all 1s ease;
+
+}
+
+.desc_index_img {
+    background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
+    height: 100%;
+    width: 50%;
+    overflow: hidden;
+    margin-bottom: 3px;
+    background-size: cover;
+}
+
+.desc_index p {
+    font-family: "Blinker";
+
+}
+
+#Zen-font {
+    font-family: "Zen Dots";
+    font-size: 2rem;
+    color: #ffffff;
+}
+
+#Bliner-font {
+    font-family: "Blinker";
+    font-size: 2rem;
+    color: #ffffff;
+}
+
+#electro{
+    font-family: "Electrolize";
+    font-size: 2rem;
+    color: #ffffff;
+}
+
 
 .to_prods a {
     background-color: var(--prim-blue);
