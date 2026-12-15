@@ -4,9 +4,10 @@
   --prim-blue: #286EAA; 
   --sec-blue: #173D5E;
   --thi-blue: #399aee;
+  --for-blue: #205786;
   --hov-blue: #abc9e2;
   --alt-purp:#621356;   /*square men lite moddat för accsess*/
-  --hov-purp:#ff58e6;
+  --hov-purp:#951e84;
   --white1: #FFFFFF;
 }
 
@@ -126,7 +127,7 @@ main {
 }
 
 .hero {
-    background: white;
+    background: var(--sec-blue);
     width: 100vw;
     height: auto;
     transition: all 1s ease;
@@ -201,7 +202,7 @@ main {
     background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
     height: 100vh;
     width: auto;
-    margin-bottom: 3px;
+    
     background-size: cover;
 }
 
@@ -216,7 +217,8 @@ main {
 
     display: grid;
     overflow: hidden;
-    grid-gap: 10px;
+    grid-gap: 2px;
+    row-gap: 2px;
     margin: auto;
     padding: 20px;
     background-color: green;
@@ -225,27 +227,11 @@ main {
     grid-template-rows: 15% auto 5%;
     grid-template-columns: 35% auto;
     grid-template-areas: 
-    'im ti' /*fix*/
-    'im de'
+    'ti ti' /*fix*/
+    'de de'
     '.. ..'
     ;
 
-}
-
-.desc_index_img {
-    grid-area: im;
-    background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
-    height: 100%;
-    width: 100%;
-    overflow: hidden;
-    background-size: cover;
-
-    justify-self: right;
-    padding-bottom: 30px;
-
-    border-radius: 12px;
-    border: solid 7px;
-    border-color: #000000;
 }
 
 .desc_index h2 {
@@ -428,7 +414,6 @@ main {
 }
 
 .prod_page_item_img {
-    background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
     height: 512px;
     width: auto;
     margin-bottom: 3px;
@@ -436,99 +421,6 @@ main {
     border-top-left-radius: 7px;
     border-top-right-radius: 7px;
 }
-
-
-.advert {
-    background: white;
-    width: 200px;
-    height: 200px;
-    margin: 10px;
-    transition: all 1s ease;
-
-}
-
-.advert p {
-    padding: 30px;
-}
-
-.advert a {
-    background-color: black;
-    column-rule-color: white;
-    padding: 15px 20px;
-    text-align: center;
-    display: block;
-    margin: 20px, 50px;
-
-}
-
-.advert:hover{
-    background-color: black;
-    color: white;
-    cursor: pointer;
-    transform: scale(1.05);
-}
-
-.advert_big {
-    background: white;
-    width: 600px;
-    height: 200px;
-    margin: 10px;
-    transition: all 1s ease;
-}
-
-.product {
-    background: white;
-    width: 300px;
-    height: 300px;
-    margin: 30px;
-    transition: all 1s ease;
-
-}
-
-.product p {
-    padding: 30px;
-}
-
-.product a {
-    background-color: black;
-    column-rule-color: white;
-    padding: 15px 20px;
-    text-align: center;
-    display: block;
-    margin: 20px, 50px;
-
-}
-
-.product:hover {
-    background-color: black;
-    color: white;
-    cursor: pointer;
-    transform: scale(1.05);
-}
-
-
-.advert_big h3 {
-    padding: 30px;
-}
-
-.advert_big a {
-    background-color: black;
-    column-rule-color: white;
-    padding: 15px 20px;
-    text-align: center;
-    display: block;
-    margin: 20px, 50px;
-
-}
-
-.advert_big:hover{
-    background-color: black;
-    color: white;
-    cursor: pointer;
-    transform: scale(1.05);
-}
-
-
 
 aside {
     grid-area: as;
@@ -538,7 +430,7 @@ aside {
 }
 
 .cat_desc {
-    background: var(--prim-blue);
+    background: var(--for-blue);
     
     width: auto;
     height: auto;
@@ -561,7 +453,7 @@ aside {
 }
 
 .cat_price {
-    background: var(--prim-blue);
+    background: var(--for-blue);
     width: auto;
     height: 20vh;
     margin: 10px;
@@ -591,7 +483,7 @@ aside {
 }
 
 .title_aside_prod {
-    background-color: var(--prim-blue);
+    background-color: var(--for-blue);
     
     border-radius: 15px;
     border: solid 7px;
@@ -621,7 +513,7 @@ aside {
 }
 
 .per_edition ul {
-    color: var(#000000);
+    color: #000000;
     font-family: "Electrolize";
     font-weight: 600;
 }
