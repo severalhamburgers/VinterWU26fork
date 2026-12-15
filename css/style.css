@@ -326,9 +326,11 @@ main {
 
     overflow: hidden;
     background: var(--alt-purp);
-    width: 28%;
-    height: 600px;
+    width: 30%;
+    height: 680px;
     margin: 10px;
+
+    justify-content: center;
      
     transition: all 1s ease;
 }
@@ -375,50 +377,18 @@ main {
 }
 
 .image_big {
-    margin-top: 10px;
-    margin-left: 10px;
-    margin-right: 10px;
-    border-radius: 10px;
-    background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
-    height: 312px;
-    margin-bottom: 3px;
+    height: 400px;
+    width: auto;
+    background-color: #FFFFFF;
+
+    align-self: center;
+
     background-size: cover;
-}
-
-.image_big_cheap {
     margin-top: 10px;
-    margin-left: 10px;
-    margin-right: 10px;
-    border-radius: 10px;
-    background-image: url(../img/cheap.webp);
-    height: 312px;
-    margin-bottom: 3px;
-    background-size: cover;
+    border-radius: 30px;
+    display: block;
+    margin: auto;
 }
-
-.image_big_mid {
-    margin-top: 10px;
-    margin-left: 10px;
-    margin-right: 10px;
-    border-radius: 10px;
-    background-image: url(../img/mid_tier.webp);
-    height: 312px;
-    margin-bottom: 3px;
-    background-size: cover;
-}
-
-.image_big_exp {
-    margin-top: 10px;
-    margin-left: 10px;
-    margin-right: 10px;
-    border-radius: 10px;
-    background-image: url(../img/expensive.webp);
-    height: 312px;
-    margin-bottom: 3px;
-    background-size: cover;
-}
-
-
 
 .prod_page_item {
     background: var(--alt-purp);
@@ -658,7 +628,7 @@ aside {
 
 
 
-footer {
+footer {    
     grid-area: ft;
     background-color: var(--sec-blue);
 }
