@@ -5,7 +5,7 @@
   --sec-blue: #173D5E;
   --thi-blue: #399aee;
   --hov-blue: #abc9e2;
-  --alt-purp:#751767;   /*square men lite moddat för accsess*/
+  --alt-purp:#621356;   /*square men lite moddat för accsess*/
   --hov-purp:#ff58e6;
   --white1: #FFFFFF;
 }
@@ -15,7 +15,7 @@ body {
     height: 100vh;
     background-color: var(--prim-blue);
     overflow-x: hidden;
-    
+    margin: 0px;
 }
 
 .wrapper_index {
@@ -23,8 +23,7 @@ body {
     overflow: hidden;
     grid-gap: 10px;
     height: auto; /*plz change*/
-    width: 100%;  
-    margin: auto;  
+    width: 100vw; 
     
     background-color: var(--prim-blue);
     grid-template-rows: 15vh 10vh auto 22vh;
@@ -42,8 +41,7 @@ body {
     overflow: hidden;
     grid-gap: 10px;
     height: auto; /*plz change*/
-    width: 95vw;
-    margin: auto;
+    width: 100vw;
 
     background-color: var(--prim-blue);
     grid-template-rows: 15vh 10vh auto 22vh;
@@ -61,8 +59,7 @@ body {
     overflow: hidden;
     grid-gap: 10px;
     height: auto; /*plz change*/
-    width: 95vw;
-    margin: auto;
+    width: 100vw;
     
     background-color: var(--prim-blue);
     grid-template-rows: 15vh 10vh auto 22vh;
@@ -121,7 +118,7 @@ main {
     background-color: var(--sec-blue);
 
     display: flex;
-    align-content: flex-start;
+    justify-content: center;
     
     flex-wrap: wrap;
     overflow: hidden;
@@ -208,51 +205,84 @@ main {
     background-size: cover;
 }
 
-.desc_index_left {
-    background: white;
-    width: 47.5vw;
-    height: 25vh;
-    margin: 10px;
+
+
+.desc_index {
+    width: 100%;
+    height: auto;
+
     transition: all 1s ease;
+    justify-content: center;
+
+    display: grid;
+    overflow: hidden;
+    grid-gap: 10px;
+    margin: auto;
+    padding: 20px;
+    background-color: green;
+    
+    background-color: var(--sec-blue);
+    grid-template-rows: 15% auto 5%;
+    grid-template-columns: 35% auto;
+    grid-template-areas: 
+    'im ti' /*fix*/
+    'im de'
+    '.. ..'
+    ;
 
 }
 
-.desc_index_left_img {
+.desc_index_img {
+    grid-area: im;
     background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
     height: 100%;
-    width: 50%;
+    width: 100%;
     overflow: hidden;
-    margin-bottom: 3px;
     background-size: cover;
+
+    justify-self: right;
+    padding-bottom: 30px;
+
+    border-radius: 12px;
+    border: solid 7px;
+    border-color: #000000;
 }
 
-.desc_index_left p {
+.desc_index h2 {
+    grid-area: ti;
+    align-self: center;
+    
+    padding-left: 7px;
+    padding-top: 12.5px;
+    padding-bottom: 12.5px;
+    background-color: white;
+    width: 51.52vw;
+
+    border-radius: 12px;
+    border: solid 7px;
+    border-color: #000000;
+
+}
+
+.desc_index p {
+    grid-area: de;
     font-family: "Blinker";
+    width: 50vw;
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-left: 10px;
+    padding-bottom: 20px;
+    font-size: 1.2rem;
+    background-color: white;
 
+    border-radius: 12px;
+    border: solid 7px;
+    border-color: #000000;
 }
 
-.desc_index_right {
-    background: white;
-    width: 47.5vw;
-    height: 25vh;
-    margin: 10px;
-    transition: all 1s ease;
 
-}
 
-.desc_index_right_img {
-    background-image: url(../img/pngtree-cooling-fan-in-the-computer-system-unit-image_15749211.jpg);
-    height: 100%;
-    width: 50%;
-    overflow: hidden;
-    margin-bottom: 3px;
-    background-size: cover;
-}
 
-.desc_index_right p {
-    font-family: "Blinker";
-
-}
 
 #Zen-font {
     font-family: "Zen Dots";
@@ -296,13 +326,10 @@ main {
 
     overflow: hidden;
     background: var(--alt-purp);
-    width: 29%;
+    width: 28%;
     height: 600px;
-    margin-left: 10px;
-    margin-right: 10px;
-    
-    margin-top: 10px;
-    margin-bottom: 10px;       
+    margin: 10px;
+     
     transition: all 1s ease;
 }
 
@@ -316,6 +343,7 @@ main {
     margin: 20px;
     padding: 10px;
 }
+
 .big_text h2 {
     color: #FFFFFF;
     text-shadow: 0px 3px 5px #000000;   
@@ -357,6 +385,40 @@ main {
     background-size: cover;
 }
 
+.image_big_cheap {
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 10px;
+    background-image: url(../img/cheap.webp);
+    height: 312px;
+    margin-bottom: 3px;
+    background-size: cover;
+}
+
+.image_big_mid {
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 10px;
+    background-image: url(../img/mid_tier.webp);
+    height: 312px;
+    margin-bottom: 3px;
+    background-size: cover;
+}
+
+.image_big_exp {
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 10px;
+    background-image: url(../img/expensive.webp);
+    height: 312px;
+    margin-bottom: 3px;
+    background-size: cover;
+}
+
+
 
 .prod_page_item {
     background: var(--alt-purp);
@@ -372,6 +434,9 @@ main {
     padding: 30px;
     color: #FFFFFF;
     font-family: "Electrolize";
+    font-size: 1.25rem;
+    text-shadow: 0px 3px 5px #000000;   
+
 }
 
 .prod_page_item h2 {
@@ -525,12 +590,8 @@ aside {
     align-self: center;
 }
 
-
-
-
-
 .cat_price {
-    background: var(--alt-purp);
+    background: var(--prim-blue);
     width: auto;
     height: 20vh;
     margin: 10px;
@@ -542,8 +603,8 @@ aside {
 
 .cat_price h2 {
     color: var(--white1);
-    text-shadow: 0px 3px 5px #000000;   
     padding: 10px;
+    text-shadow: 0px 3px 5px #000000;   
 
 }
 
@@ -575,7 +636,7 @@ aside {
 }
 
 .per_edition {
-    background-color: var(--alt-purp);
+    background-color: var(--white1);
     padding: 5px;
     margin: 10px;
     border-radius: 15px;
@@ -583,17 +644,16 @@ aside {
 }
 
 .per_edition h4 {
-    color: var(--white1);
+    color: #000000;
     font-family: "Electrolize";
-    text-shadow: 0px 3px 5px #000000;   
     font-weight: 900;
+
 }
 
 .per_edition ul {
-    color: var(--white1);
+    color: var(#000000);
     font-family: "Electrolize";
     font-weight: 600;
-    text-shadow: 0px 3px 8px #000000;   
 }
 
 
@@ -601,5 +661,17 @@ aside {
 footer {
     grid-area: ft;
     background-color: var(--sec-blue);
+}
 
+footer h2{
+    font-family: "Zen Dots";
+    color: var(--white1);
+    padding-left: 15px;
+}
+
+footer p{
+    font-size: 1.2rem;
+    font-family: "Electrolize";
+    color: var(--white1);
+    padding-left: 15px;
 }
